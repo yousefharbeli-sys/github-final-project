@@ -4,3 +4,5 @@ A simple Bash script calculator that calculates simple interest based on user in
 
 ## Formula
 `Simple Interest = (Principal * Rate * Time) / 100`
+
+ 
